@@ -1,0 +1,102 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Diogo de Góes Zanetti | Portfólio profissional</title><link rel="stylesheet" href="world.css?v=6"><script src="omega-geometry.js" defer></script><script src="scene.js?v=5" defer></script><script src="repos.js?v=4" defer></script><script src="route.js?v=5" defer></script><script src="resume.js" defer></script><!-- seo:begin --><meta name="description" content="Portfólio de Diogo de Góes Zanetti: arquiteto de soluções, líder técnico e escritor. Acesse o currículo, projetos públicos no GitHub e artigos.">
+<link rel="canonical" href="https://exadmax.github.io/omega-diogo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Diogo de Góes Zanetti | Portfólio profissional">
+<meta property="og:description" content="Portfólio de Diogo de Góes Zanetti: arquiteto de soluções, líder técnico e escritor. Acesse o currículo, projetos públicos no GitHub e artigos.">
+<meta property="og:url" content="https://exadmax.github.io/omega-diogo/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Omega Diogo">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","url":"https://exadmax.github.io/omega-diogo/","name":"Omega Diogo","alternateName":"Diogo de Góes Zanetti"}</script><!-- seo:end --></head><body data-world="lobby"><a class="skip" href="#conteudo">Pular para o conteúdo</a><header class="top"><div class="wrap top-inner"><a class="signature" href="#inicio"><img class="brand-img" src="omega-diogo.svg" alt="" width="54" height="54">Omega Diogo</a><nav aria-label="Acesso direto"><a href="#projetos">Projetos</a><a href="#artigos">Artigos</a><a href="#perfil">Perfil</a></nav></div></header>
+<main id="conteudo"><div class="wrap lobby" data-view="inicio" tabindex="-1"><div class="lobby-copy"><p class="eyebrow">PORTFÓLIO INTERATIVO</p><h1>Diogo de Góes <span>Zanetti</span></h1><p class="description">Desenvolvedor, escritor e autor de mundos fictícios. Escolha uma escada e mude a gravidade.</p></div>
+<section class="scene" aria-label="Mapa jogável de três portas">
+ <div class="scene-label"><span>MAPA · A ESCADARIA</span><span id="scene-status" aria-live="polite">Escolha um destino</span></div>
+ <canvas id="world" width="800" height="640" aria-hidden="true"></canvas>
+ <nav class="doors" aria-label="Portas da escadaria">
+  <a class="door" data-room="0" href="#projetos"><span class="door-dot blue" aria-hidden="true"></span><span><strong>Projetos</strong><small>GitHub</small></span><kbd aria-hidden="true">1</kbd></a>
+  <a class="door" data-room="1" href="#artigos"><span class="door-dot orange" aria-hidden="true"></span><span><strong>Artigos</strong><small>Substack</small></span><kbd aria-hidden="true">2</kbd></a>
+  <a class="door" data-room="2" href="#perfil"><span class="door-dot purple" aria-hidden="true"></span><span><strong>Perfil</strong><small>LinkedIn</small></span><kbd aria-hidden="true">3</kbd></a>
+ </nav>
+ <div class="scene-tools"><p class="scene-help">Clique em uma escada ou porta. No teclado, use 1, 2 ou 3.</p><button class="motion" id="pause-spin" type="button" aria-pressed="false" hidden>Pausar giro</button><button class="motion" id="skip-build" type="button" hidden>Pular abertura</button></div>
+</section></div>
+
+<div data-view="projetos" class="destination" tabindex="-1"><div class="wrap trail"><a href="#inicio">Voltar à escadaria</a><span>Oficina</span></div><section class="room wrap" id="code" data-panel="code" aria-labelledby="code-title">
+<div class="console">
+  <div class="console-bar"><span class="console-light" aria-hidden="true"></span><span>exadmax@oficina</span><span class="console-branch">~/projetos</span></div>
+  <div class="console-welcome"><div>
+    <p class="eyebrow">GITHUB / CÓDIGO ABERTO</p><h1 id="code-title">A oficina<span class="cursor" aria-hidden="true">_</span></h1>
+    <p class="room-desc">Projetos que eu abro pra experimentar, resolver problemas e compartilhar código.</p>
+   </div><pre class="code-rain" aria-hidden="true">01    10     01   10
+   11      01   00
+0     01     10   01
+  00    11    01
+1    10    00   11
+   01      10     00</pre></div>
+  </div>
+<div class="catalogue"><label for="repo-search"><span aria-hidden="true">$ </span>Buscar nos projetos</label><input id="repo-search" type="search" placeholder="Ex.: PointTester ou Java"><p id="repo-state" role="status">Seleção inicial de repositórios públicos.</p>
+<ul id="repo-list" class="entries">
+<li><a href="https://github.com/exadmax/pointtester"><strong>PointTester</strong><span>Experimentos com periféricos e energia no Windows.</span></a></li>
+<li><a href="https://exadmax.github.io/DVRCentral/"><strong>Central DVR</strong><span>Painel doméstico com câmeras, agenda e clima.</span></a></li>
+</ul>
+<button id="repo-more" type="button" hidden>Mostrar mais projetos</button></div>
+<a class="plain" href="https://github.com/exadmax?tab=repositories">Ver todos os repositórios no GitHub</a>
+</section></div>
+<div data-view="artigos" class="destination" tabindex="-1"><div class="wrap trail"><a href="#inicio">Voltar à escadaria</a><span>Biblioteca</span></div><section class="room wrap" id="writing" data-panel="writing" aria-labelledby="writing-title">
+<header class="masthead">
+ <p class="eyebrow">Diogo Zanetti <span aria-hidden="true">/</span> Escrita sobre tecnologia</p>
+ <h1 id="writing-title">A Biblioteca</h1>
+ <p>Arquitetura, decisões técnicas e IA a partir do que acontece no trabalho.</p>
+</header>
+<div class="newspaper">
+ <article class="lead-story">
+  <p class="eyebrow">Em destaque <span aria-hidden="true">/</span> Engenharia de software</p>
+  <h2><a href="https://omegadiogo.substack.com/p/divida-tecnica-nao-e-sempre-ruim">Dívida técnica não é sempre ruim: como decidir</a></h2>
+  <p>Quando aceitar um atalho faz sentido, o que ele custa e quando voltar pra resolver.</p>
+  <a class="read-story" href="https://omegadiogo.substack.com/p/divida-tecnica-nao-e-sempre-ruim">Ler o artigo no Substack</a>
+ </article>
+ <aside class="news-sidebar" aria-label="Mais leitura">
+  <section><p class="eyebrow">ARQUIVO</p><h3>Mais artigos</h3><p>O índice completo fica no Substack.</p><a class="read-story" href="https://omegadiogo.substack.com/archive">Abrir o arquivo de artigos</a></section>
+  <section class="fiction-note"><p class="eyebrow">FICÇÃO AUTORAL</p><h3>Crônicas de Proto</h3><p>Outro gênero, outro mundo. Aqui a leitura começa em papel antigo.</p><a class="read-story" href="#contos">Abrir o pergaminho</a></section>
+ </aside>
+</div>
+</section></div>
+<div data-view="perfil" class="destination" tabindex="-1"><div class="wrap trail"><a href="#inicio">Voltar à escadaria</a><span>Estúdio</span></div><!--cv:begin--><section class="room wrap cv-room" id="profile" data-panel="profile" aria-labelledby="profile-title">
+ <p class="eyebrow">PERFIL PROFISSIONAL</p><h1 id="profile-title">Diogo de Góes Zanetti</h1>
+ <div class="cv-downloads" aria-label="Baixar currículo">
+  <a class="button" href="Diogo-Zanetti-CV-PT.pdf" download>Baixar currículo em português (PDF)</a>
+  <a class="button cv-download-en" href="Diogo-Zanetti-CV-EN.pdf" download lang="en">Download résumé in English (PDF)</a>
+ </div>
+ <p><a class="plain" href="https://www.linkedin.com/in/diogogzanetti">Perfil no LinkedIn</a></p>
+ <div class="cv-languages" role="group" aria-label="Idioma do currículo na tela">
+  <button type="button" data-cv-switch="pt" aria-pressed="true" aria-controls="cv-pt cv-en">Português</button>
+  <button type="button" data-cv-switch="en" aria-pressed="false" aria-controls="cv-pt cv-en" lang="en">English</button>
+ </div><section class="cv-text" id="cv-pt" lang="pt-BR" data-cv-lang="pt">
+ <h2>Arquiteto de Soluções | Liderança Técnica</h2><p class="room-desc">Supervisor de Tecnologia na Samsung SDS, com mais de 20 anos em desenvolvimento de software. Atuo no desenho de sistemas distribuídos e integrações corporativas, liderando decisões de arquitetura e acompanhando a entrega do código à produção. Minha base é Java, Kotlin e Spring, com experiência em AWS, mensageria e modernização de sistemas.</p>
+ <h3>Competências</h3><dl class="profile-list"><div><dt>Arquitetura e backend</dt><dd>Sistemas distribuídos, microserviços, Java, Kotlin, Spring Boot, Spring Security e APIs REST.</dd></div><div><dt>Integração e dados</dt><dd>Kafka, RabbitMQ/AMQP, gRPC, Protobuf, Oracle/PLSQL, MongoDB e Redis.</dd></div><div><dt>Cloud e operação</dt><dd>AWS (S3, Lambda, RDS), Docker, Kubernetes/EKS, CI/CD, observabilidade e análise de desempenho e memória.</dd></div></dl>
+ <h3>Experiência profissional</h3><ol class="cv-timeline"><li><h4>Samsung SDS <span>Supervisor de Tecnologia</span></h4><p class="cv-date">fev. 2020 - atual</p><ul><li>Lidero tecnicamente equipes de desenvolvimento, combinando desenho de soluções com revisão de arquitetura, qualidade e acompanhamento da entrega.</li><li>Padronizo integrações entre serviços usando APIs REST, Kafka, RabbitMQ e formatos como JSON e Protobuf.</li><li>Atuo na evolução de produtos com reconhecimento facial e analytics, na infraestrutura AWS e na investigação de incidentes e gargalos de desempenho em produção.</li></ul></li><li><h4>Tokio Marine Seguradora <span>Analista de Sistemas Sênior</span></h4><p class="cv-date">jan. 2015 - fev. 2020</p><ul><li>Modelei e desenvolvi aplicações Java para o setor de seguros, incluindo APIs REST, persistência Oracle/PLSQL e uso de cache com Redis e Ehcache.</li></ul></li><li><h4>BRQ <span>Consultor Arquiteto / Desenvolvedor Java Sênior</span></h4><p class="cv-date">jul. 2014 - dez. 2014</p><ul><li>Desenhei e desenvolvi aplicações Java para o setor de educação, em colaboração com equipes distribuídas. Atuei em APIs REST, segurança e persistência.</li></ul></li><li><h4>eWave do Brasil <span>Consultor Java Sênior</span></h4><p class="cv-date">fev. 2013 - mai. 2014</p><ul><li>Traduzi requisitos de clientes de telecomunicações e seguros em entregas Java, acompanhando desenvolvimento, integração SOA e operação em produção.</li></ul></li><li><h4>Diebold <span>Consultor Java Sênior</span></h4><p class="cv-date">jul. 2011 - fev. 2013</p><ul><li>Desenvolvi funcionalidades para sistemas bancários em Java, JSF e EJB, integrados a mainframe.</li></ul></li><li><h4>Progonos <span>Analista Java Sênior</span></h4><p class="cv-date">nov. 2010 - jul. 2011</p><ul><li>Evoluí e corrigi sistemas de seguros no ecossistema Java, Spring, Hibernate e Oracle.</li></ul></li><li><h4>Diebold Procomp <span>Consultor Java Sênior</span></h4><p class="cv-date">ago. 2010 - nov. 2010</p><ul><li>Desenvolvi funcionalidades para aplicações bancárias com Java, JSF e EJB.</li></ul></li><li><h4>Nextel Telecomunicações <span>Consultor Java Sênior; Líder de Time de Desenvolvimento a partir de mai. 2010</span></h4><p class="cv-date">set. 2008 - ago. 2010</p><ul><li>Atuei na especificação e implementação de integrações de faturamento BSCS, adaptadores SOA e serviços web; coordenei o trabalho técnico da equipe.</li></ul></li></ol>
+ <details><summary>Início de carreira</summary><ol class="cv-timeline"><li><h4>IBOPE <span>Consultor Java Pleno</span></h4><p class="cv-date">ago. 2006 - ago. 2008</p></li><li><h4>Dextra Sistemas <span>Consultor Java Pleno</span></h4><p class="cv-date">abr. 2006 - jul. 2006</p></li><li><h4>Opuscom <span>Analista de Sistemas Java</span></h4><p class="cv-date">dez. 2005 - abr. 2006</p></li><li><h4>CPqD <span>Analista de Sistemas Java Júnior</span></h4><p class="cv-date">mai. 2003 - dez. 2005</p></li><li><h4>UNICAMP <span>Analista de Sistemas Júnior</span></h4><p class="cv-date">mar. 2002 - mai. 2003</p></li><li><h4>ExaDMAX <span>Desenvolvedor Web Freelance</span></h4><p class="cv-date">out. 1999 - out. 2002</p></li></ol></details>
+ <h3>Formação</h3><p>Bacharelado em Sistemas de Informação, Unianhanguera Educacional (2002 - 2005)</p>
+ </section><section class="cv-text" id="cv-en" lang="en" data-cv-lang="en" hidden>
+ <h2>Solutions Architect | Technical Leadership</h2><p class="room-desc">Technology Supervisor at Samsung SDS with more than 20 years in software development. I design distributed systems and enterprise integrations, lead architecture decisions, and follow delivery from code to production. My background is in Java, Kotlin, and Spring, with experience in AWS, messaging, and application modernization.</p>
+ <h3>Core skills</h3><dl class="profile-list"><div><dt>Architecture and backend</dt><dd>Distributed systems, microservices, Java, Kotlin, Spring Boot, Spring Security, and REST APIs.</dd></div><div><dt>Integration and data</dt><dd>Kafka, RabbitMQ/AMQP, gRPC, Protobuf, Oracle/PLSQL, MongoDB, and Redis.</dd></div><div><dt>Cloud and operations</dt><dd>AWS (S3, Lambda, RDS), Docker, Kubernetes/EKS, CI/CD, observability, and performance and memory analysis.</dd></div></dl>
+ <h3>Professional experience</h3><ol class="cv-timeline"><li><h4>Samsung SDS <span>Technology Supervisor</span></h4><p class="cv-date">Feb 2020 - Present</p><ul><li>Provide technical leadership for development teams, combining solution design with architecture reviews, quality practices, and delivery oversight.</li><li>Standardize integrations across services using REST APIs, Kafka, RabbitMQ, and formats such as JSON and Protobuf.</li><li>Support products involving facial recognition and analytics, as well as AWS infrastructure and troubleshooting of production incidents and performance bottlenecks.</li></ul></li><li><h4>Tokio Marine Seguradora <span>Senior Systems Analyst</span></h4><p class="cv-date">Jan 2015 - Feb 2020</p><ul><li>Designed and developed Java applications for the insurance sector, including REST APIs, Oracle/PLSQL persistence, and Redis and Ehcache caching.</li></ul></li><li><h4>BRQ <span>Consulting Architect / Senior Java Developer</span></h4><p class="cv-date">Jul 2014 - Dec 2014</p><ul><li>Designed and developed Java applications for the education sector with distributed teams, contributing to REST APIs, security, and persistence.</li></ul></li><li><h4>eWave do Brasil <span>Senior Java Consultant</span></h4><p class="cv-date">Feb 2013 - May 2014</p><ul><li>Turned telecom and insurance requirements into Java features and supported development, SOA integration, and production operation.</li></ul></li><li><h4>Diebold <span>Senior Java Consultant</span></h4><p class="cv-date">Jul 2011 - Feb 2013</p><ul><li>Developed features for banking systems using Java, JSF, and EJB with mainframe integration.</li></ul></li><li><h4>Progonos <span>Senior Java Analyst</span></h4><p class="cv-date">Nov 2010 - Jul 2011</p><ul><li>Enhanced and maintained insurance systems using Java, Spring, Hibernate, and Oracle.</li></ul></li><li><h4>Diebold Procomp <span>Senior Java Consultant</span></h4><p class="cv-date">Aug 2010 - Nov 2010</p><ul><li>Developed features for banking applications using Java, JSF, and EJB.</li></ul></li><li><h4>Nextel Telecomunicações <span>Senior Java Consultant; Development Team Lead from May 2010</span></h4><p class="cv-date">Sep 2008 - Aug 2010</p><ul><li>Specified and implemented BSCS billing integrations, SOA adapters, and web services, and coordinated the team's technical work.</li></ul></li></ol>
+ <details><summary>Early career</summary><ol class="cv-timeline"><li><h4>IBOPE <span>Java Consultant</span></h4><p class="cv-date">Aug 2006 - Aug 2008</p></li><li><h4>Dextra Sistemas <span>Java Consultant</span></h4><p class="cv-date">Apr 2006 - Jul 2006</p></li><li><h4>Opuscom <span>Java Systems Analyst</span></h4><p class="cv-date">Dec 2005 - Apr 2006</p></li><li><h4>CPqD <span>Junior Java Systems Analyst</span></h4><p class="cv-date">May 2003 - Dec 2005</p></li><li><h4>UNICAMP <span>Junior Systems Analyst</span></h4><p class="cv-date">Mar 2002 - May 2003</p></li><li><h4>ExaDMAX <span>Freelance Web Developer</span></h4><p class="cv-date">Oct 1999 - Oct 2002</p></li></ol></details>
+ <h3>Education</h3><p>Bachelor's degree in Information Systems, Unianhanguera Educacional (2002 - 2005)</p>
+ </section></section><!--cv:end--></div>
+<div data-view="contos" class="wrap folio-wrap" tabindex="-1">
+<nav class="trail" aria-label="Caminho de volta"><a href="#inicio">Escadaria</a><a href="#artigos">Voltar à Biblioteca</a></nav>
+<article class="vellum">
+ <p class="eyebrow">UNIVERSO AUTORAL · FANTASIA</p>
+ <h1>Crônicas de Proto</h1>
+ <p class="folio-sub">Um mundo de mitos, memória e poder</p>
+ <svg class="engraving" viewBox="0 0 560 190" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.25">
+ <defs><pattern id="currents" width="32" height="8" patternUnits="userSpaceOnUse"><path d="M0 4q8 -3 16 0t16 0" fill="none" stroke="#785d3e" stroke-opacity=".28"/></pattern></defs>
+ <ellipse cx="280" cy="130" rx="224" ry="38" fill="url(#currents)" opacity=".85"/>
+ <path d="M20 127l76-56 23 14 54-63 57 69 25-17 25 14 43-28 30 25 51-59 71 71 16-13 47 38M124 76l49-54 22 35-23-11-17 17m233-10 23-27 24 26-22-9-12 10M52 131c49-18 77-14 118-15 53 0 54 19 110 19 55 0 76-19 130-21 39-1 59 5 97 20" />
+ <path d="M81 148c41-9 71-8 91-5m-58 12 52-3m191-7c27-8 65-9 105-3m-77 13 54-1m-173 4c14-3 25-3 45 0m-72 6c29 6 56 7 82 0" />
+ <circle cx="280" cy="47" r="19"/><circle cx="280" cy="47" r="3"/><path d="M280 20v16m0 32v8m-27-29h16m22 0h16"/>
+ <path d="M43 124v-34m-10 27 10-7 10 7m-8-16 8 7m-20 0 10-8m464 23v-32m-10 24 10-7 10 7m-17-9 7-8 7 8m18 20V99m-7 18 7-5 7 5"/>
+ </svg>
+ <div class="folio-text"><h2>O lago de Gora</h2><p>Em Nari, Gora é mais que um lago sagrado. Suas águas guardam memórias, e o que elas devolvem pode mudar o destino de quem chega à margem.</p><p>Proto é meu universo de ficção em desenvolvimento. Este pergaminho é a entrada para esse mundo.</p></div>
+ <p class="folio-signed">Diogo de Góes Zanetti</p>
+</article></div>
+</main><footer class="wrap foot" data-seo><a href="perfil.html">Currículo de Diogo Zanetti</a><a href="resume.html" lang="en">English résumé</a></footer></body></html>
